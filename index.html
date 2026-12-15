@@ -8,19 +8,20 @@
     <meta name="author" content="twintail.in">
     <meta name="theme-color" content="#d92570">
     <meta name="robots" content="index, follow">
-    <link rel="icon" href="assets/images/logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="assets/images/logo.png">
+    <link rel="icon" href="assets/images/favicon.webp" type="image/webp">
+    <link rel="apple-touch-icon" href="assets/images/favicon.webp">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="canonical" href="https://vocaloid.in/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="twintail.in">
     <meta property="og:url" content="https://vocaloid.in/">
     <meta property="og:title" content="Vocaloid India Community | Hatsune Miku, Songs & Beginner Guide">
     <meta property="og:description" content="A welcoming Vocaloid India Community for learning about Hatsune Miku, virtual singers, voicebanks, Vocaloid songs, and music software.">
-    <meta property="og:image" content="https://vocaloid.in/hero.png">
+    <meta property="og:image" content="https://vocaloid.in/assets/images/hero-banner.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Vocaloid India Community | twintail.in">
     <meta name="twitter:description" content="Learn about virtual singers, voicebanks, Vocaloid software, and the Vocaloid India Community.">
-    <meta name="twitter:image" content="https://vocaloid.in/hero.png">
+    <meta name="twitter:image" content="https://vocaloid.in/assets/images/hero-banner.webp">
     <title>Vocaloid India Community | Hatsune Miku & Vocaloid Guide</title>
     
     <script>
@@ -82,7 +83,7 @@
     }
     </script>
 
-    <link rel="preload" href="hero.png" as="image">
+    <link rel="preload" href="assets/images/hero-banner.webp" as="image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
@@ -273,7 +274,7 @@
             position: absolute;
             inset: 0;
             z-index: -1;
-            background: linear-gradient(90deg, rgba(45, 7, 28, .88), rgba(82, 12, 48, .55), rgba(45, 7, 28, .16)), url("hero.png") center/cover;
+            background: linear-gradient(90deg, rgba(45, 7, 28, .88), rgba(82, 12, 48, .55), rgba(45, 7, 28, .16)), url("assets/images/hero-banner.webp") center/cover;
         }
         .gate-label { font: 500 .78rem "DM Mono", monospace; letter-spacing: .15em; margin-bottom: 18px; }
         .gate-title { font-size: clamp(4rem, 12vw, 9.4rem); line-height: .78; letter-spacing: -.1em; margin-left: -.08em; }
@@ -298,7 +299,7 @@
             position: absolute;
             inset: 0;
             z-index: -1;
-            background: linear-gradient(90deg, rgba(28, 7, 18, .82) 0%, rgba(52, 10, 31, .52) 46%, rgba(31, 6, 20, .12) 100%), url("hero.png") center/cover;
+            background: linear-gradient(90deg, rgba(28, 7, 18, .82) 0%, rgba(52, 10, 31, .52) 46%, rgba(31, 6, 20, .12) 100%), url("assets/images/hero-banner.webp") center/cover;
         }
         .hero-card::after {
             content: "TWINTAIL.IN  •  TWINTAIL.IN  •  TWINTAIL.IN";
@@ -416,6 +417,7 @@
             footer p { margin-top: 14px; }
         }
     </style>
+    <link rel="stylesheet" href="css/features.css">
 </head>
 <body>
     <div class="bg-video-wrap" aria-hidden="true"><video autoplay muted loop playsinline><source src="bg_site.mp4" type="video/mp4"></video></div>
@@ -561,6 +563,8 @@
         </section>
     </main>
 
+    <section id="twintail-studio" aria-label="Twintail Studio & 50 Interactive Features"></section>
+
     <footer>
         <div class="container footer-inner">
             <div>
@@ -591,5 +595,6 @@
             else { await navigator.clipboard?.writeText(window.location.href); }
         });
     </script>
+    <script src="js/features.js" defer></script>
 </body>
 </html>
