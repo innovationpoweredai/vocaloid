@@ -1,0 +1,45 @@
+{
+  "name": "twintail.in — Indian Vocaloid & Virtual Singer Hub",
+  "short_name": "twintail.in",
+  "description": "India's community hub for VOCALOID, Hatsune Miku, UTAU, Synthesizer V, listening nights, artworks, and interactive synth tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff8f4",
+  "theme_color": "#d92570",
+  "icons": [
+    {
+      "src": "assets/images/favicon.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Events",
+      "short_name": "Events",
+      "url": "/events.html"
+    },
+    {
+      "name": "Highlights",
+      "short_name": "Highlights",
+      "url": "/highlights.html"
+    },
+    {
+      "name": "Community",
+      "short_name": "Community",
+      "url": "/community.html"
+    },
+    {
+      "name": "Music Player",
+      "short_name": "Music",
+      "url": "/musicplay.html"
+    }
+  ]
+}
